@@ -1,3 +1,4 @@
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(__file__)); import hinh_nen
 #!/usr/bin/env python3
 """Bộ sinh trang tĩnh cho kynanglamviec.com.
 
@@ -185,6 +186,7 @@ def build_home():
   <p><a class="btn" href="{{{{R}}}}tu-danh-gia/">Tự đánh giá kỹ năng</a>
      <a class="btn ghost" href="{{{{R}}}}bai-hoc/">Xem bài học</a></p>
 </section>
+{hinh_nen.kynanglamviec()}
 
 <h2>Bạn đang ở đâu trên đường nghề nghiệp?</h2>
 <p>Chọn nhóm gần với bạn nhất. Đây chỉ là lộ trình gợi ý: mọi bài đều mở, bạn tự chọn bậc cho từng kỹ năng.</p>
