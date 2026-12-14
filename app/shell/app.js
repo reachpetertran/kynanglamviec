@@ -220,7 +220,7 @@
   // ---------- Dấu ✓ cạnh link tới bài đã xong (ngoài thẻ bài và bản đồ khóa, nơi site đã tự đánh dấu) ----------
   if (main) [].forEach.call(main.querySelectorAll('a[href]'), function (x) {
     if (x.closest('.app-home,.app-list,.app-crumb,.app-progress,.lesson-card,.coursemap,.course-strip,.pager,.app-course,.sach-more')) return;
-    var p = x.pathname.replace(/index\.html$/, '');
+    var p = (x.pathname || new URL(x.getAttribute('href'), location.href).pathname).replace(/index\.html$/, '');
     var sc = p.match(/^\/sach\/chuong-(\d+)\/$/);
     if ((!sc && !/\/(bai-hoc|lessons)\/[^\/]+\/$/.test(p)) || p === path) return;
     if (isDone(sc ? 'sach-c' + sc[1] : slugOf(p))) x.insertAdjacentHTML('beforeend', ' <span class="app-tick" aria-label="✓">✓</span>');

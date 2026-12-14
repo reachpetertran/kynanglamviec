@@ -151,3 +151,39 @@ html[data-dark] .foot{background:#0d1515}
 html[data-dark] .adult{background:#18233a}
 html[data-dark] .links{background:#251f35}
 html[data-dark] main img[src$=".svg"]:not(.logo){background:#fbfaf7;border-radius:10px}
+
+/* ===== Khung app theo hệ Nền (14/12/2026) =====
+   Website đã chuyển sang Nền: thanh trên, thanh tab, bảng Aa, thẻ lộ trình dùng token Nền (--c-*, --vien, --bong, --bo).
+   Chữ đọc dùng font của site (Be Vietnam Pro), không ép font có chân nữa. */
+html{background:var(--c-ground)}
+main p,main li,main .lead,main blockquote p,article.lesson p,article.lesson li{font-family:var(--f-body)}
+.app-top{background:var(--c-surface);color:var(--c-ink);border-bottom:var(--vien) solid var(--c-line)}
+.app-brand{color:var(--c-ink);font-family:var(--f-title);font-weight:800;font-size:19px}
+.app-brand img{border:2px solid var(--c-line);border-radius:9px}
+.app-aa{border:2px solid var(--c-line);border-radius:999px;color:var(--c-ink);background:var(--c-surface);font-family:var(--f-title);font-weight:800}
+.app-help{background:var(--coral-500);color:#fff;border:var(--vien) solid var(--c-line);border-radius:999px;box-shadow:0 3px 0 var(--c-line);
+  font-family:var(--f-title);font-weight:800}
+.app-help:active{transform:translateY(3px);box-shadow:none}
+.app-panel{background:var(--c-surface);color:var(--c-ink);border:var(--vien) solid var(--c-line);border-radius:var(--bo);
+  box-shadow:0 var(--bong) 0 var(--c-line);font-family:var(--f-body)}
+.app-row button,.app-row a{border:2px solid var(--c-line);border-radius:999px;color:var(--c-ink);background:var(--c-surface);font-weight:600}
+.app-row button[aria-pressed="true"],.app-row a[aria-current="true"]{border-color:var(--c-line);background:var(--c-accent);color:var(--navy-900);font-weight:800}
+.app-tabs{background:var(--c-surface);border-top:var(--vien) solid var(--c-line)}
+.app-tabs a{color:var(--c-muted);font-family:var(--f-body);font-weight:600}
+.app-tabs a svg{padding:2px 14px;box-sizing:content-box;border-radius:999px}
+.app-tabs a[aria-current="page"],:root[data-theme="dark"] .app-tabs a[aria-current="page"]{color:var(--c-ink);font-weight:800}
+.app-tabs a[aria-current="page"] svg{background:var(--c-accent);color:var(--navy-900)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .app-tabs a[aria-current="page"]{color:var(--c-ink)}}
+.app-tabs a:active{background:var(--sun-100)}
+.app-course,.app-continue,.app-progress,.app-bookcard{background:var(--c-surface);color:var(--c-ink);border:var(--vien) solid var(--c-line);
+  border-radius:var(--bo);box-shadow:0 var(--bong) 0 var(--c-line);font-family:var(--f-body)}
+.app-continue{background:var(--sun-100)}
+.app-course small,.app-continue small,.app-list small,.app-crumb small{color:var(--c-muted)}
+.app-bar{background:var(--sky-100);border:2px solid var(--c-line);height:12px}
+.app-bar i{background:var(--c-ok)}
+.app-list a{color:var(--c-ink)}
+main input[type=search],main input[type=text],main textarea{border:2px solid var(--c-line);border-radius:var(--bo-nho);background:var(--c-surface);color:var(--c-ink);padding:.6rem .9rem;min-height:48px;width:100%}
+/* Tối trong app: site chỉ có nền sáng, app bật tối bằng html[data-dark] nên đổi token Nền theo */
+html:root[data-dark]{--c-ground:#121a2e;--c-surface:#1b2540;--c-ink:#eef2fb;--c-muted:#a9b4cc;--c-line:#0a0f1c;--c-action:var(--sun-500);--c-on-action:#1f2a48;
+  --coral-100:#4a2230;--sun-100:#4a3c10;--teal-100:#123f38;--sky-100:#16223c;--grass-100:#22381a;--plum-100:#33264a;--orange-100:#47301a;--m2:#47301a}
+html[data-dark] body{background:var(--c-ground);color:var(--c-ink)}
