@@ -1,0 +1,1463 @@
+{
+ "phien_ban": "v1",
+ "site": "kynanglamviec.com",
+ "giay_phep": "CC BY-NC-SA 4.0",
+ "so_bai": 76,
+ "bai": [
+  {
+   "id": "k1-xac-nhan-chi-dan",
+   "khoa": "bai-le",
+   "ky_nang": "K1",
+   "bac": 2,
+   "nhom": [
+    "N2",
+    "N3"
+   ],
+   "tieu_de": "Nhận chỉ dẫn và xác nhận lại trước khi làm",
+   "mo_ta": "Hỏi lại đúng ba điểm hay bị thiếu khi nhận việc: kết quả, hạn chót, tiêu chuẩn đạt. Tóm tắt một chỉ dẫn trong 1–2 câu để người giao xác nhận.",
+   "muc_tieu": [
+    "Hỏi lại đúng ba điểm hay bị thiếu khi nhận việc: kết quả, hạn chót, tiêu chuẩn đạt.",
+    "Tóm tắt một chỉ dẫn trong 1–2 câu để người giao xác nhận."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k1-xac-nhan-chi-dan/",
+   "kiem_ngay": "2026-11-13",
+   "url_en": "https://kynanglamviec.com/en/lessons/k1-confirm-instructions/"
+  },
+  {
+   "id": "k5-ghi-viec-va-bao-som",
+   "khoa": "bai-le",
+   "ky_nang": "K5",
+   "bac": 2,
+   "nhom": [
+    "N2",
+    "N3"
+   ],
+   "tieu_de": "Ghi lại việc được giao và báo sớm khi có thể trễ hạn",
+   "mo_ta": "Ghi mỗi việc được giao thành một dòng gồm 5 cột: việc, kết quả, hạn, người giao, trạng thái. Viết tin nhắn báo sớm gồm 4 phần: tình trạng, lý do, phương án, đề nghị.",
+   "muc_tieu": [
+    "Ghi mỗi việc được giao thành một dòng gồm 5 cột: việc, kết quả, hạn, người giao, trạng thái.",
+    "Viết tin nhắn báo sớm gồm 4 phần: tình trạng, lý do, phương án, đề nghị."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k5-ghi-viec-va-bao-som/",
+   "kiem_ngay": "2026-11-13",
+   "url_en": "https://kynanglamviec.com/en/lessons/k5-track-tasks-and-flag-delays-early/"
+  },
+  {
+   "id": "k2-viet-email-cong-viec",
+   "khoa": "bai-le",
+   "ky_nang": "K2",
+   "bac": 2,
+   "nhom": [
+    "N2",
+    "N3"
+   ],
+   "tieu_de": "Viết email công việc có một mục đích và một đề nghị rõ",
+   "mo_ta": "Viết tiêu đề email nói rõ việc gì và cần gì. Viết thân email theo 4 phần: chào, bối cảnh, đề nghị, hạn.",
+   "muc_tieu": [
+    "Viết tiêu đề email nói rõ việc gì và cần gì.",
+    "Viết thân email theo 4 phần: chào, bối cảnh, đề nghị, hạn."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k2-viet-email-cong-viec/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k2-write-a-work-email/"
+  },
+  {
+   "id": "k2-bao-cao-tien-do",
+   "khoa": "bai-le",
+   "ky_nang": "K2",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Báo cáo tiến độ ngắn theo 3 phần",
+   "mo_ta": "Viết báo cáo tiến độ theo 3 phần: đã xong, đang vướng, cần hỗ trợ. Đưa số liệu và mốc thời gian cụ thể vào báo cáo.",
+   "muc_tieu": [
+    "Viết báo cáo tiến độ theo 3 phần: đã xong, đang vướng, cần hỗ trợ.",
+    "Đưa số liệu và mốc thời gian cụ thể vào báo cáo."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k2-bao-cao-tien-do/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k2-write-a-progress-report/"
+  },
+  {
+   "id": "k3-mo-ta-van-de-va-phuong-an",
+   "khoa": "bai-le",
+   "ky_nang": "K3",
+   "bac": 2,
+   "nhom": [
+    "N2",
+    "N3"
+   ],
+   "tieu_de": "Mô tả vấn đề rõ và mang theo hai phương án khi hỏi",
+   "mo_ta": "Mô tả một vấn đề gồm hiện tượng, thời điểm, ảnh hưởng và việc đã thử. Đưa ra hai phương án kèm đề xuất trước khi xin ý kiến cấp trên.",
+   "muc_tieu": [
+    "Mô tả một vấn đề gồm hiện tượng, thời điểm, ảnh hưởng và việc đã thử.",
+    "Đưa ra hai phương án kèm đề xuất trước khi xin ý kiến cấp trên."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k3-mo-ta-van-de-va-phuong-an/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k3-describe-a-problem-with-two-options/"
+  },
+  {
+   "id": "k7-xin-va-dung-phan-hoi",
+   "khoa": "bai-le",
+   "ky_nang": "K7",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Chủ động xin phản hồi và biến nó thành hành động",
+   "mo_ta": "Đặt một câu hỏi xin phản hồi cụ thể về một việc vừa làm. Chuyển một góp ý thành một hành động có thời hạn.",
+   "muc_tieu": [
+    "Đặt một câu hỏi xin phản hồi cụ thể về một việc vừa làm.",
+    "Chuyển một góp ý thành một hành động có thời hạn."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-xin-va-dung-phan-hoi/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-ask-for-and-use-feedback/"
+  },
+  {
+   "id": "k8-chia-viec-du-an-nhom",
+   "khoa": "bai-le",
+   "ky_nang": "K8",
+   "bac": 2,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Chia việc trong dự án nhóm bằng bảng phân công",
+   "mo_ta": "Lập bảng phân công gồm phần việc, người phụ trách, hạn và đầu ra. Đặt một mốc kiểm tra chung trước hạn cuối.",
+   "muc_tieu": [
+    "Lập bảng phân công gồm phần việc, người phụ trách, hạn và đầu ra.",
+    "Đặt một mốc kiểm tra chung trước hạn cuối."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k8-chia-viec-du-an-nhom/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k8-split-work-in-a-group-project/"
+  },
+  {
+   "id": "k10-dung-ai-an-toan",
+   "khoa": "bai-le",
+   "ky_nang": "K10",
+   "bac": 3,
+   "nhom": [
+    "N2",
+    "N3"
+   ],
+   "tieu_de": "Dùng AI hỗ trợ công việc an toàn và tự kiểm tra kết quả",
+   "mo_ta": "Nhận ra loại thông tin không được đưa vào công cụ AI bên ngoài. Kiểm tra kết quả AI theo 3 câu hỏi trước khi dùng.",
+   "muc_tieu": [
+    "Nhận ra loại thông tin không được đưa vào công cụ AI bên ngoài.",
+    "Kiểm tra kết quả AI theo 3 câu hỏi trước khi dùng."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k10-dung-ai-an-toan/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k10-use-ai-safely/"
+  },
+  {
+   "id": "k2-ke-vi-du-star",
+   "khoa": "bai-le",
+   "ky_nang": "K2",
+   "bac": 2,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Kể một ví dụ thật bằng STAR khi phỏng vấn",
+   "mo_ta": "Kể một ví dụ của mình theo 4 phần STAR trong khoảng 2 phút. Nêu kết quả có số liệu hoặc bằng chứng cụ thể.",
+   "muc_tieu": [
+    "Kể một ví dụ của mình theo 4 phần STAR trong khoảng 2 phút.",
+    "Nêu kết quả có số liệu hoặc bằng chứng cụ thể."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k2-ke-vi-du-star/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k2-tell-a-star-example/"
+  },
+  {
+   "id": "k7-ke-hoach-90-ngay",
+   "khoa": "bai-le",
+   "ky_nang": "K7",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Lập kế hoạch học cho 90 ngày đầu ở chỗ làm mới",
+   "mo_ta": "Chia 90 ngày đầu thành 3 giai đoạn với một trọng tâm cho mỗi giai đoạn. Viết 3 mục tiêu đo được và thống nhất chúng với cấp trên.",
+   "muc_tieu": [
+    "Chia 90 ngày đầu thành 3 giai đoạn với một trọng tâm cho mỗi giai đoạn.",
+    "Viết 3 mục tiêu đo được và thống nhất chúng với cấp trên."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-ke-hoach-90-ngay/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-plan-your-first-90-days/"
+  },
+  {
+   "id": "k4-de-xuat-cai-tien",
+   "khoa": "bai-le",
+   "ky_nang": "K4",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Viết đề xuất cải tiến nhỏ có hiện trạng, giải pháp và lợi ích",
+   "mo_ta": "Viết đề xuất cải tiến 1 trang gồm hiện trạng, giải pháp, lợi ích, cách thử. Đề xuất một lần chạy thử nhỏ, có cách đo kết quả.",
+   "muc_tieu": [
+    "Viết đề xuất cải tiến 1 trang gồm hiện trạng, giải pháp, lợi ích, cách thử.",
+    "Đề xuất một lần chạy thử nhỏ, có cách đo kết quả."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k4-de-xuat-cai-tien/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k4-propose-a-small-improvement/"
+  },
+  {
+   "id": "k1-nghe-het-va-nhac-lai",
+   "khoa": "bai-le",
+   "ky_nang": "K1",
+   "bac": 1,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Nghe hết chỉ dẫn, nhắc lại và làm đúng từng bước",
+   "mo_ta": "Nghe hết một chỉ dẫn ngắn mà không ngắt lời, rồi nhắc lại bằng lời của mình. Làm đúng một chỉ dẫn gồm 3 bước theo đúng thứ tự.",
+   "muc_tieu": [
+    "Nghe hết một chỉ dẫn ngắn mà không ngắt lời, rồi nhắc lại bằng lời của mình.",
+    "Làm đúng một chỉ dẫn gồm 3 bước theo đúng thứ tự."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k1-nghe-het-va-nhac-lai/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k1-listen-fully-and-repeat-back/"
+  },
+  {
+   "id": "k3-noi-ro-cho-vuong-va-nho-giup",
+   "khoa": "bai-le",
+   "ky_nang": "K3",
+   "bac": 1,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Nói rõ chỗ mình vướng và nhờ giúp đúng người, đúng lúc",
+   "mo_ta": "Nói chỗ mình đang vướng trong 1 câu: đang làm gì, vướng ở bước nào. Chọn đúng người để nhờ và chọn lúc hỏi phù hợp.",
+   "muc_tieu": [
+    "Nói chỗ mình đang vướng trong 1 câu: đang làm gì, vướng ở bước nào.",
+    "Chọn đúng người để nhờ và chọn lúc hỏi phù hợp."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k3-noi-ro-cho-vuong-va-nho-giup/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k3-say-where-you-are-stuck-and-ask-for-help/"
+  },
+  {
+   "id": "k6-khi-ke-hoach-thay-doi-nho",
+   "khoa": "bai-le",
+   "ky_nang": "K6",
+   "bac": 1,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Khi kế hoạch đổi: nói ra chỗ bối rối và tiếp tục làm",
+   "mo_ta": "Hỏi 2 câu để nắm việc mới khi kế hoạch thay đổi nhỏ: giờ làm gì, việc cũ xử lý ra sao. Thử lại một việc làm chưa được, có thay đổi một điểm trong cách làm.",
+   "muc_tieu": [
+    "Hỏi 2 câu để nắm việc mới khi kế hoạch thay đổi nhỏ: giờ làm gì, việc cũ xử lý ra sao.",
+    "Thử lại một việc làm chưa được, có thay đổi một điểm trong cách làm."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k6-khi-ke-hoach-thay-doi-nho/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k6-when-plans-change-a-little/"
+  },
+  {
+   "id": "k4-hoi-con-cach-nao-khac",
+   "khoa": "bai-le",
+   "ky_nang": "K4",
+   "bac": 1,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Hỏi \"còn cách nào khác?\" và nêu một ý tưởng cho nhóm",
+   "mo_ta": "Nghĩ ra ít nhất 3 cách làm khác nhau cho một nhiệm vụ trước khi chọn. Nêu một ý tưởng cho nhóm trong 2 câu: ý tưởng là gì, giúp được gì.",
+   "muc_tieu": [
+    "Nghĩ ra ít nhất 3 cách làm khác nhau cho một nhiệm vụ trước khi chọn.",
+    "Nêu một ý tưởng cho nhóm trong 2 câu: ý tưởng là gì, giúp được gì."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k4-hoi-con-cach-nao-khac/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k4-ask-is-there-another-way/"
+  },
+  {
+   "id": "k9-nhan-vai-nho-trong-nhom",
+   "khoa": "bai-le",
+   "ky_nang": "K9",
+   "bac": 1,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Nhận một vai nhỏ trong nhóm và chỉ bạn mới một việc",
+   "mo_ta": "Nhận và làm tốt một vai nhỏ trong nhóm: giữ giờ, ghi chép hoặc nhắc việc. Chỉ cho người mới một việc mình đã biết theo 4 bước.",
+   "muc_tieu": [
+    "Nhận và làm tốt một vai nhỏ trong nhóm: giữ giờ, ghi chép hoặc nhắc việc.",
+    "Chỉ cho người mới một việc mình đã biết theo 4 bước."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k9-nhan-vai-nho-trong-nhom/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k9-take-a-small-role-in-a-group/"
+  },
+  {
+   "id": "k10-mat-khau-va-thong-tin-ca-nhan",
+   "khoa": "bai-le",
+   "ky_nang": "K10",
+   "bac": 1,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Giữ mật khẩu và thông tin cá nhân khi bắt đầu đi làm",
+   "mo_ta": "Tạo mật khẩu dài, khác nhau cho từng tài khoản, và bật xác thực hai lớp. Nói 3 loại thông tin cá nhân không nên đăng hay gửi cho người lạ, và vì sao.",
+   "muc_tieu": [
+    "Tạo mật khẩu dài, khác nhau cho từng tài khoản, và bật xác thực hai lớp.",
+    "Nói 3 loại thông tin cá nhân không nên đăng hay gửi cho người lạ, và vì sao."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k10-mat-khau-va-thong-tin-ca-nhan/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k10-passwords-and-personal-information/"
+  },
+  {
+   "id": "k10-nhan-ra-lua-dao-qua-email-tin-nhan",
+   "khoa": "bai-le",
+   "ky_nang": "K10",
+   "bac": 2,
+   "nhom": [
+    "N2",
+    "N3"
+   ],
+   "tieu_de": "Nhận ra email, tin nhắn lừa đảo thường gặp khi đi làm",
+   "mo_ta": "Chỉ ra ít nhất 2 dấu hiệu lừa đảo trong một email hoặc tin nhắn công việc. Xử lý tin nhắn đáng ngờ theo 3 bước: dừng, kiểm tra qua kênh khác, báo đúng người.",
+   "muc_tieu": [
+    "Chỉ ra ít nhất 2 dấu hiệu lừa đảo trong một email hoặc tin nhắn công việc.",
+    "Xử lý tin nhắn đáng ngờ theo 3 bước: dừng, kiểm tra qua kênh khác, báo đúng người."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k10-nhan-ra-lua-dao-qua-email-tin-nhan/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k10-spot-scams-in-emails-and-messages/"
+  },
+  {
+   "id": "k6-lam-quen-cong-cu-va-quy-trinh-moi",
+   "khoa": "bai-le",
+   "ky_nang": "K6",
+   "bac": 2,
+   "nhom": [
+    "N2",
+    "N3"
+   ],
+   "tieu_de": "Khi công cụ hoặc quy trình thay đổi, làm quen nhanh và hỏi lý do",
+   "mo_ta": "Làm quen một công cụ hoặc quy trình mới theo 4 bước, bắt đầu bằng hỏi lý do thay đổi. Nhận một góp ý, hỏi rõ một điểm và sửa mà không bỏ dở công việc.",
+   "muc_tieu": [
+    "Làm quen một công cụ hoặc quy trình mới theo 4 bước, bắt đầu bằng hỏi lý do thay đổi.",
+    "Nhận một góp ý, hỏi rõ một điểm và sửa mà không bỏ dở công việc."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k6-lam-quen-cong-cu-va-quy-trinh-moi/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k6-get-used-to-new-tools-and-processes/"
+  },
+  {
+   "id": "k4-thu-cach-lam-moi-nho",
+   "khoa": "bai-le",
+   "ky_nang": "K4",
+   "bac": 2,
+   "nhom": [
+    "N2",
+    "N3"
+   ],
+   "tieu_de": "Thử một cách làm mới nhỏ và ghi lại kết quả",
+   "mo_ta": "Lập một phiếu thử nhỏ gồm: cách cũ, cách mới, đo gì, thử bao lâu. Ghi một góp ý cải tiến kèm lý do và kết quả thử.",
+   "muc_tieu": [
+    "Lập một phiếu thử nhỏ gồm: cách cũ, cách mới, đo gì, thử bao lâu.",
+    "Ghi một góp ý cải tiến kèm lý do và kết quả thử."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k4-thu-cach-lam-moi-nho/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k4-try-a-small-new-way-of-working/"
+  },
+  {
+   "id": "k7-nghe-nghiep-quanh-em",
+   "khoa": "n1",
+   "ky_nang": "K7",
+   "bac": 1,
+   "nhom": [
+    "N1"
+   ],
+   "tieu_de": "Nghề nghiệp quanh em",
+   "mo_ta": "Đi \"săn nghề\" quanh nhà, quanh trường và làm tấm Thẻ nghề đầu tiên.",
+   "muc_tieu": [
+    "Kể tên ít nhất 5 nghề quanh mình và mỗi nghề làm việc gì.",
+    "Điền 4 ô đầu của một Thẻ nghề."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-nghe-nghiep-quanh-em/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-jobs-around-you/"
+  },
+  {
+   "id": "k9-dieu-phoi-viec-nho-cua-nhom",
+   "khoa": "bai-le",
+   "ky_nang": "K9",
+   "bac": 2,
+   "nhom": [
+    "N2",
+    "N3"
+   ],
+   "tieu_de": "Lên tiếng đề xuất và điều phối một việc nhỏ của nhóm",
+   "mo_ta": "Đề xuất cách làm cho nhóm khi chưa ai lên tiếng, trong 3 câu, kèm câu xin ý kiến. Điều phối một việc nhỏ theo 4 bước, đến khi chốt lại kết quả với nhóm.",
+   "muc_tieu": [
+    "Đề xuất cách làm cho nhóm khi chưa ai lên tiếng, trong 3 câu, kèm câu xin ý kiến.",
+    "Điều phối một việc nhỏ theo 4 bước, đến khi chốt lại kết quả với nhóm."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k9-dieu-phoi-viec-nho-cua-nhom/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k9-coordinate-small-group-tasks/"
+  },
+  {
+   "id": "k4-muon-y-tuong-tu-linh-vuc-khac",
+   "khoa": "bai-le",
+   "ky_nang": "K4",
+   "bac": 4,
+   "nhom": [
+    "N4"
+   ],
+   "tieu_de": "Mượn ý tưởng từ lĩnh vực khác và dẫn một dự án cải tiến đến kết quả đo được",
+   "mo_ta": "Viết lại bài toán của đội ở dạng chung và tìm 3 lĩnh vực khác đã gặp bài toán giống. Dẫn một vòng cải tiến 5 bước, từ hiện trạng có số liệu đến quyết định giữ, chỉnh hay bỏ.",
+   "muc_tieu": [
+    "Viết lại bài toán của đội ở dạng chung và tìm 3 lĩnh vực khác đã gặp bài toán giống.",
+    "Dẫn một vòng cải tiến 5 bước, từ hiện trạng có số liệu đến quyết định giữ, chỉnh hay bỏ."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k4-muon-y-tuong-tu-linh-vuc-khac/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k4-borrow-ideas-from-other-fields/"
+  },
+  {
+   "id": "k7-nghe-nao-cung-can-ky-nang",
+   "khoa": "n1",
+   "ky_nang": "K7",
+   "bac": 1,
+   "nhom": [
+    "N1"
+   ],
+   "tieu_de": "Nghề nào cũng cần kỹ năng",
+   "mo_ta": "Làm \"thám tử kỹ năng\" và điền ô thứ 5 của Thẻ nghề.",
+   "muc_tieu": [
+    "Nói một nghề cần ít nhất 2 kỹ năng làm việc, kèm ví dụ việc dùng kỹ năng đó.",
+    "Kể một công nghệ mà một nghề quen thuộc đang dùng."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-nghe-nao-cung-can-ky-nang/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-every-job-needs-skills/"
+  },
+  {
+   "id": "k4-nuoi-van-hoa-thu-nghiem",
+   "khoa": "bai-le",
+   "ky_nang": "K4",
+   "bac": 5,
+   "nhom": [
+    "N5",
+    "N6"
+   ],
+   "tieu_de": "Tạo chỗ cho đội dám thử và chọn ý tưởng để đầu tư bằng bằng chứng",
+   "mo_ta": "Đặt một quỹ thử nghiệm cố định cho đội: bao nhiêu giờ, bao nhiêu tiền, ai duyệt, trong bao lâu. Chấm và chọn ý tưởng theo 4 tiêu chí, gồm mức bằng chứng và khả năng quay lại. Dẫn một buổi rút kinh nghiệm không đổ lỗi sau một lần thử không thành.",
+   "muc_tieu": [
+    "Đặt một quỹ thử nghiệm cố định cho đội: bao nhiêu giờ, bao nhiêu tiền, ai duyệt, trong bao lâu.",
+    "Chấm và chọn ý tưởng theo 4 tiêu chí, gồm mức bằng chứng và khả năng quay lại.",
+    "Dẫn một buổi rút kinh nghiệm không đổ lỗi sau một lần thử không thành."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k4-nuoi-van-hoa-thu-nghiem/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k4-build-a-culture-of-experiments/"
+  },
+  {
+   "id": "k7-ai-cung-co-the-lam-nghe-nay",
+   "khoa": "n1",
+   "ky_nang": "K7",
+   "bac": 1,
+   "nhom": [
+    "N1"
+   ],
+   "tieu_de": "Ai cũng có thể làm nghề này",
+   "mo_ta": "Nhận ra câu định kiến giới về nghề và đổi nó thành câu hỏi về kỹ năng.",
+   "muc_tieu": [
+    "Nhận ra một câu nói định kiến giới về nghề.",
+    "Đổi câu đó thành câu hỏi: nghề này cần kỹ năng gì?"
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-ai-cung-co-the-lam-nghe-nay/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-anyone-can-do-this-job/"
+  },
+  {
+   "id": "k8-cung-nhau-hoan-thanh-nhiem-vu",
+   "khoa": "n1",
+   "ky_nang": "K8",
+   "bac": 1,
+   "nhom": [
+    "N1"
+   ],
+   "tieu_de": "Cùng nhau hoàn thành nhiệm vụ",
+   "mo_ta": "Lập Bảng nhiệm vụ \"Ai – Làm gì – Xong khi nào\" và cùng làm áp phích nghề.",
+   "muc_tieu": [
+    "Cùng nhóm lập Bảng nhiệm vụ gồm: ai, làm gì, xong khi nào.",
+    "Làm xong phần việc của mình và hỏi khi cần giúp."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k8-cung-nhau-hoan-thanh-nhiem-vu/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k8-finish-a-task-together/"
+  },
+  {
+   "id": "k5-nhan-viec-va-giu-hen",
+   "khoa": "n1",
+   "ky_nang": "K5",
+   "bac": 1,
+   "nhom": [
+    "N1"
+   ],
+   "tieu_de": "Nhận việc và giữ hẹn",
+   "mo_ta": "Nghe hết, nhắc lại, ghi hạn; thấy chậm thì báo sớm và nói mình cần gì.",
+   "muc_tieu": [
+    "Nhận một nhiệm vụ và nhắc lại: làm gì, xong khi nào.",
+    "Báo sớm khi thấy mình có thể trễ, kèm điều mình cần."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k5-nhan-viec-va-giu-hen/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k5-take-on-a-task-and-keep-your-promise/"
+  },
+  {
+   "id": "k7-phong-van-nguoi-lam-nghe",
+   "khoa": "n1",
+   "ky_nang": "K7",
+   "bac": 1,
+   "nhom": [
+    "N1"
+   ],
+   "tieu_de": "Phỏng vấn người làm nghề",
+   "mo_ta": "Chuẩn bị 5 câu hỏi, phỏng vấn an toàn và kể lại nghề trong 2 phút.",
+   "muc_tieu": [
+    "Chuẩn bị 5 câu hỏi và phỏng vấn một người làm nghề, có người lớn đi cùng.",
+    "Kể lại nghề đó trong 2 phút bằng Thẻ nghề."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-phong-van-nguoi-lam-nghe/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-interview-someone-about-their-job/"
+  },
+  {
+   "id": "k7-ngay-hoi-nghe-nghiep",
+   "khoa": "n1",
+   "ky_nang": "K7",
+   "bac": 1,
+   "nhom": [
+    "N1"
+   ],
+   "tieu_de": "Ôn tập: Ngày hội nghề nghiệp của nhà em",
+   "mo_ta": "Ôn cả khóa bằng một Ngày hội: trưng bày Thẻ nghề, kể nghề, đóng vai, kiểm chéo 6 bài.",
+   "muc_tieu": [
+    "Dùng Thẻ nghề để kể về ít nhất 3 nghề.",
+    "Trả lời 6 câu kiểm chéo, mỗi câu ứng với một bài của khóa."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-ngay-hoi-nghe-nghiep/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-job-fair-review/"
+  },
+  {
+   "id": "k7-hieu-minh-chon-huong",
+   "khoa": "n2",
+   "ky_nang": "K7",
+   "bac": 2,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Hiểu mình để chọn hướng thử bằng ba vòng",
+   "mo_ta": "Vẽ Bản đồ ba vòng, chọn 2 hướng và một phép thử nhỏ trong 14 ngày.",
+   "muc_tieu": [
+    "Viết Bản đồ ba vòng: điều mình thích làm, điều làm được có bằng chứng, điều kiện thật.",
+    "Chọn 2 hướng thử và lên một phép thử nhỏ trong 14 ngày."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-hieu-minh-chon-huong/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-know-yourself-choose-a-direction/"
+  },
+  {
+   "id": "k7-doc-tin-tuyen-dung",
+   "khoa": "n2",
+   "ky_nang": "K7",
+   "bac": 2,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Đọc tin tuyển dụng làm thêm, thực tập để chọn đúng và tránh bẫy",
+   "mo_ta": "Tách yêu cầu bắt buộc và ưu tiên, chấm mức phù hợp, nhận ra 3 dấu hiệu cần dừng lại.",
+   "muc_tieu": [
+    "Tách yêu cầu bắt buộc và ưu tiên trong một tin tuyển dụng, rồi chấm mức phù hợp của mình.",
+    "Nhận ra 3 dấu hiệu cần dừng lại: thông tin mập mờ, thu tiền, giữ giấy tờ gốc."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-doc-tin-tuyen-dung/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-read-a-job-ad/"
+  },
+  {
+   "id": "k2-viet-cv-dau-tien",
+   "khoa": "n2",
+   "ky_nang": "K2",
+   "bac": 2,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Viết CV một trang khi chưa có kinh nghiệm đi làm",
+   "mo_ta": "Viết CV 5 phần, mỗi dòng theo công thức động từ + việc + kết quả, khớp với một tin cụ thể.",
+   "muc_tieu": [
+    "Viết CV một trang gồm 5 phần, khớp với một tin tuyển dụng cụ thể.",
+    "Viết mỗi dòng hoạt động theo công thức động từ + việc + kết quả."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k2-viet-cv-dau-tien/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k2-write-your-first-cv/"
+  },
+  {
+   "id": "k2-chuan-bi-phong-van",
+   "khoa": "n2",
+   "ky_nang": "K2",
+   "bac": 2,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Chuẩn bị buổi phỏng vấn đầu tiên theo ba chặng trước, trong, sau",
+   "mo_ta": "Luyện giới thiệu 60 giây, chuẩn bị 2 câu hỏi ngược và nhắn cảm ơn trong 24 giờ.",
+   "muc_tieu": [
+    "Nói phần giới thiệu bản thân trong 60 giây theo 3 ý: hiện tại, đã làm, vì sao chọn nơi này.",
+    "Chuẩn bị 2 câu hỏi ngược và gửi tin cảm ơn trong 24 giờ sau phỏng vấn."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k2-chuan-bi-phong-van/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k2-prepare-your-first-interview/"
+  },
+  {
+   "id": "k2-giao-tiep-tuan-dau",
+   "khoa": "n2",
+   "ky_nang": "K2",
+   "bac": 1,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Giao tiếp tuần đầu ở chỗ làm bằng cách chào, hỏi và nhắn tin đủ ý",
+   "mo_ta": "Hỏi đúng lúc bằng sổ câu hỏi, viết tin nhắn công việc 4 ý, báo nghỉ hay trễ ca đúng cách.",
+   "muc_tieu": [
+    "Gom câu hỏi vào sổ và hỏi người hướng dẫn vào lúc họ rảnh.",
+    "Viết tin nhắn công việc đủ 4 ý: chào và tên, việc gì, cần gì, cảm ơn."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k2-giao-tiep-tuan-dau/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k2-communicate-in-your-first-week/"
+  },
+  {
+   "id": "k7-hoc-nhanh-viec-moi",
+   "khoa": "n2",
+   "ky_nang": "K7",
+   "bac": 2,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Học nhanh việc mới bằng cách xem, làm thử, tự ghi quy trình và tự kiểm tra",
+   "mo_ta": "Dùng vòng 4 bước và lịch ôn 1–3–7 ngày để nhớ quy trình mới mà không phải hỏi lại.",
+   "muc_tieu": [
+    "Ghi một quy trình mới bằng lời của mình, gồm các bước và lỗi hay gặp.",
+    "Tự kiểm tra quy trình không nhìn sổ, theo lịch ôn sau 1, 3 và 7 ngày."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-hoc-nhanh-viec-moi/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-learn-a-new-task-fast/"
+  },
+  {
+   "id": "k7-on-tap-ho-so-san-sang",
+   "khoa": "n2",
+   "ky_nang": "K7",
+   "bac": 2,
+   "nhom": [
+    "N2"
+   ],
+   "tieu_de": "Ôn tập: Kiểm chéo Hồ sơ sẵn sàng đi làm và lập kế hoạch 30 ngày",
+   "mo_ta": "Kiểm chéo 6 tờ với một người bạn, sửa 3 điểm yếu nhất và lên kế hoạch 30 ngày.",
+   "muc_tieu": [
+    "Kiểm chéo Hồ sơ sẵn sàng đi làm của mình và của bạn bằng bảng kiểm 7 dòng.",
+    "Lập kế hoạch 30 ngày gồm số hồ sơ sẽ nộp, một phép thử và lịch ôn."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-on-tap-ho-so-san-sang/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-review-your-job-ready-file/"
+  },
+  {
+   "id": "k5-sap-uu-tien-nhieu-viec",
+   "khoa": "n3",
+   "ky_nang": "K5",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Sắp ưu tiên khi nhiều việc cùng lúc và thương lượng lại hạn",
+   "mo_ta": "Dùng ma trận ảnh hưởng × hạn và một câu hỏi lại khi hai người cùng giao việc gấp.",
+   "muc_tieu": [
+    "Xếp các việc trong tuần vào 4 ô theo ảnh hưởng và hạn, kèm thời gian ước lượng.",
+    "Viết một tin nhắn xin chọn ưu tiên hoặc lùi hạn, có đề xuất cụ thể."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k5-sap-uu-tien-nhieu-viec/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k5-prioritise-competing-tasks/"
+  },
+  {
+   "id": "k1-nghe-va-chot-viec-sau-hop",
+   "khoa": "n3",
+   "ky_nang": "K1",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Nghe trong cuộc họp và chốt việc bằng tin nhắn tóm tắt",
+   "mo_ta": "Ghi họp theo 3 ô, rồi gửi tóm tắt trong 24 giờ để ai cũng hiểu cùng một việc.",
+   "muc_tieu": [
+    "Ghi một cuộc họp theo 3 ô: quyết định, việc (ai, gì, hạn), câu hỏi còn mở.",
+    "Viết tin nhắn tóm tắt họp dưới 80 chữ để mọi người xác nhận."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k1-nghe-va-chot-viec-sau-hop/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k1-close-actions-after-a-meeting/"
+  },
+  {
+   "id": "k3-xu-ly-yeu-cau-khach-hang",
+   "khoa": "n3",
+   "ky_nang": "K3",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Xử lý yêu cầu và phàn nàn của khách hàng nội bộ và bên ngoài",
+   "mo_ta": "Bốn bước nghe hết, xác nhận, đưa phương án có hạn, theo dõi, dùng cho cả khách lẫn đồng nghiệp.",
+   "muc_tieu": [
+    "Tóm tắt nhu cầu của một khách hàng thành một câu để khách xác nhận.",
+    "Đưa ra phương án nằm trong quyền hạn của mình, kèm thời điểm báo lại."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k3-xu-ly-yeu-cau-khach-hang/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k3-handle-customer-requests/"
+  },
+  {
+   "id": "k3-tim-nguyen-nhan-goc",
+   "khoa": "n3",
+   "ky_nang": "K3",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Tìm nguyên nhân gốc trước khi sửa, không chỉ xử lý triệu chứng",
+   "mo_ta": "Hỏi \"Vì sao?\" nhiều lần, kiểm bằng số liệu, rồi tách sửa tạm và sửa gốc.",
+   "muc_tieu": [
+    "Dùng chuỗi câu hỏi \"Vì sao?\" để đi từ hiện tượng đến một nguyên nhân có thể sửa được.",
+    "Tách một sự cố thành việc sửa tạm và việc sửa gốc, mỗi việc có người làm và hạn."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k3-tim-nguyen-nhan-goc/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k3-find-the-root-cause/"
+  },
+  {
+   "id": "k6-khi-viec-khong-nhu-ke-hoach",
+   "khoa": "n3",
+   "ky_nang": "K6",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Khi việc không như kế hoạch, báo ngay, khắc phục và rút kinh nghiệm",
+   "mo_ta": "Bốn bước sau một lần làm hỏng hoặc khi kế hoạch đổi, và 4 câu hỏi rút kinh nghiệm.",
+   "muc_tieu": [
+    "Báo một sai sót trong ngày, gồm việc gì, ảnh hưởng gì và bạn đang khắc phục ra sao.",
+    "Rút kinh nghiệm bằng 4 câu hỏi và viết ra một cách làm mới để thử."
+   ],
+   "phut": 15,
+   "url": "https://kynanglamviec.com/bai-hoc/k6-khi-viec-khong-nhu-ke-hoach/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k6-when-work-goes-off-plan/"
+  },
+  {
+   "id": "k8-phoi-hop-dong-nghiep",
+   "khoa": "n3",
+   "ky_nang": "K8",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Phối hợp với đồng nghiệp khác bộ phận và nêu bất đồng tôn trọng",
+   "mo_ta": "Lập bản đồ phối hợp, bàn giao bằng 3 dòng, và nêu bất đồng tập trung vào công việc.",
+   "muc_tieu": [
+    "Lập bản đồ phối hợp gồm các đầu mối, điều bạn cần từ họ và điều họ cần từ bạn.",
+    "Nêu một bất đồng bằng câu 3 phần: điều quan sát, lý do, đề xuất thử."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k8-phoi-hop-dong-nghiep/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k8-work-with-other-teams/"
+  },
+  {
+   "id": "k7-chuan-bi-danh-gia-90-ngay",
+   "khoa": "n3",
+   "ky_nang": "K7",
+   "bac": 3,
+   "nhom": [
+    "N3"
+   ],
+   "tieu_de": "Ôn tập: chuẩn bị buổi đánh giá cuối thử việc hoặc sau 90 ngày",
+   "mo_ta": "Gom bằng chứng từ Sổ tay 90 ngày, tự đánh giá, rồi đặt mục tiêu cho 90 ngày tới.",
+   "muc_tieu": [
+    "Chọn 3 ví dụ STAR có số liệu từ Sổ tay 90 ngày cho buổi đánh giá.",
+    "Viết 1 điểm mạnh, 1 điểm cần tiến bộ và 3 mục tiêu đo được cho 90 ngày tới."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-chuan-bi-danh-gia-90-ngay/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-prepare-your-90-day-review/"
+  },
+  {
+   "id": "k3-nhin-van-de-theo-he-thong",
+   "khoa": "n4",
+   "ky_nang": "K3",
+   "bac": 4,
+   "nhom": [
+    "N4"
+   ],
+   "tieu_de": "Nhìn vấn đề trong cả hệ thống trước khi đề xuất sửa",
+   "mo_ta": "Vẽ sơ đồ tác động, hỏi \"rồi sao nữa?\" hai lần, và tìm điểm sửa ít tốn mà hiệu quả lâu.",
+   "muc_tieu": [
+    "Vẽ sơ đồ tác động 5–7 ô cho một vấn đề lặp lại, có ít nhất một vòng lặp.",
+    "Nêu hai tác động dây chuyền của một đề xuất trước khi trình nó."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k3-nhin-van-de-theo-he-thong/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k3-see-the-whole-system/"
+  },
+  {
+   "id": "k3-quyet-dinh-khi-thieu-thong-tin",
+   "khoa": "n4",
+   "ky_nang": "K3",
+   "bac": 4,
+   "nhom": [
+    "N4"
+   ],
+   "tieu_de": "Ra quyết định khi thiếu thông tin và nói rõ mình đang giả định gì",
+   "mo_ta": "Phân loại quyết định, ghi giả định, đặt tín hiệu đổi ý và phương án dự phòng.",
+   "muc_tieu": [
+    "Phân loại một quyết định là dễ đảo ngược hay khó đảo ngược, rồi chọn mức thông tin cần có.",
+    "Viết phiếu quyết định gồm giả định, tín hiệu đổi ý, phương án dự phòng và ngày xem lại."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k3-quyet-dinh-khi-thieu-thong-tin/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k3-decide-with-incomplete-information/"
+  },
+  {
+   "id": "k2-thuyet-phuc-khong-can-chuc-danh",
+   "khoa": "n4",
+   "ky_nang": "K2",
+   "bac": 4,
+   "nhom": [
+    "N4"
+   ],
+   "tieu_de": "Thuyết phục và đàm phán khi không có chức danh quản lý",
+   "mo_ta": "Lập bản đồ các bên, viết đề xuất một trang, và đàm phán theo lợi ích chứ không theo lập trường.",
+   "muc_tieu": [
+    "Lập bản đồ các bên liên quan: ai quyết, ai bị ảnh hưởng, mỗi người được và mất gì.",
+    "Viết đề xuất một trang có số liệu, hai phương án, rủi ro và một đề nghị cụ thể."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k2-thuyet-phuc-khong-can-chuc-danh/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k2-persuade-without-authority/"
+  },
+  {
+   "id": "k8-go-bat-dong-chuyen-mon",
+   "khoa": "n4",
+   "ky_nang": "K8",
+   "bac": 4,
+   "nhom": [
+    "N4"
+   ],
+   "tieu_de": "Nghe phản biện và gỡ bất đồng chuyên môn trong nhóm",
+   "mo_ta": "Nhắc lại ý người kia đến khi họ gật đầu, tách sự kiện khỏi diễn giải, rồi thống nhất tiêu chí.",
+   "muc_tieu": [
+    "Nhắc lại quan điểm phản biện của người khác đến mức họ xác nhận là đúng ý.",
+    "Dẫn hai đồng nghiệp đang bất đồng qua 4 bước: sự kiện, diễn giải, tiêu chí chung, thử nghiệm."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k8-go-bat-dong-chuyen-mon/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k8-resolve-professional-disagreements/"
+  },
+  {
+   "id": "k9-kem-cap-dong-nghiep",
+   "khoa": "n4",
+   "ky_nang": "K9",
+   "bac": 4,
+   "nhom": [
+    "N4"
+   ],
+   "tieu_de": "Kèm cặp một đồng nghiệp trong ba tháng",
+   "mo_ta": "Đặt mục tiêu kèm cặp, giao việc theo 4 nấc, hỏi trước khi chỉ, và phản hồi theo hành vi.",
+   "muc_tieu": [
+    "Lập kế hoạch kèm cặp 3 tháng gồm 2–3 mục tiêu đo được và lịch gặp 1-1.",
+    "Chọn đúng nấc giao việc (làm mẫu, làm cùng, quan sát, tự làm) cho từng việc."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k9-kem-cap-dong-nghiep/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k9-coach-a-colleague/"
+  },
+  {
+   "id": "k5-du-an-gon-nhe",
+   "khoa": "n4",
+   "ky_nang": "K5",
+   "bac": 4,
+   "nhom": [
+    "N4"
+   ],
+   "tieu_de": "Quản lý một dự án nhỏ trên một trang giấy",
+   "mo_ta": "Một trang dự án gồm mục tiêu, phạm vi, mốc, vai trò, phụ thuộc và rủi ro, cập nhật 15 phút mỗi tuần.",
+   "muc_tieu": [
+    "Lập một trang dự án gồm mục tiêu đo được, phạm vi, 3–5 mốc, vai trò và 3 rủi ro chính.",
+    "Chạy buổi cập nhật tuần 15 phút và đánh dấu việc phụ thuộc bộ phận khác."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k5-du-an-gon-nhe/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k5-run-a-lean-project/"
+  },
+  {
+   "id": "k10-bien-quy-dinh-thanh-viec-lam",
+   "khoa": "n4",
+   "ky_nang": "K10",
+   "bac": 4,
+   "nhom": [
+    "N4"
+   ],
+   "tieu_de": "Đọc một văn bản quy định mới và biến nó thành việc cần làm",
+   "mo_ta": "Kiểm số hiệu, hiệu lực, văn bản bị thay thế và điều khoản chuyển tiếp, rồi lập bảng việc cho nhóm.",
+   "muc_tieu": [
+    "Điền phiếu theo dõi một văn bản quy định: số hiệu, cơ quan, ngày ban hành, ngày hiệu lực, văn bản bị thay thế, chuyển tiếp.",
+    "Chuyển một điều khoản thành việc cần làm có người phụ trách, hạn và bằng chứng."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k10-bien-quy-dinh-thanh-viec-lam/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k10-turn-rules-into-practice/"
+  },
+  {
+   "id": "k7-lam-moi-nghe-nghiep",
+   "khoa": "n4",
+   "ky_nang": "K7",
+   "bac": 4,
+   "nhom": [
+    "N4"
+   ],
+   "tieu_de": "Ôn tập: làm mới nghề nghiệp bằng kế hoạch 1–3 năm",
+   "mo_ta": "Ôn trộn cả khóa, liệt kê kỹ năng mang theo được, chọn hướng đi và thử nhỏ trước khi chuyển.",
+   "muc_tieu": [
+    "Liệt kê 5 kỹ năng mang theo được, mỗi kỹ năng có một bằng chứng từ Sổ công cụ chuyên gia.",
+    "Lập kế hoạch nghề 1–3 năm gồm một hướng đi, một thử nghiệm nghề nhỏ và 3 mốc đo được."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-lam-moi-nghe-nghiep/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-renew-your-career/"
+  },
+  {
+   "id": "k7-tu-chuyen-vien-thanh-quan-ly",
+   "khoa": "n5",
+   "ky_nang": "K7",
+   "bac": 5,
+   "nhom": [
+    "N5"
+   ],
+   "tieu_de": "Từ chuyên viên thành quản lý",
+   "mo_ta": "Đổi thước đo thành công, chọn việc buông, việc giữ, việc mới, và xin phản hồi nhiều chiều.",
+   "muc_tieu": [
+    "Lập Bản chuyển vai gồm 3 việc buông, 2 việc giữ và 4 việc mới của người quản lý.",
+    "Xin phản hồi nhiều chiều bằng 3 câu hỏi: nên tiếp tục, nên bắt đầu, nên dừng."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k7-tu-chuyen-vien-thanh-quan-ly/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k7-from-specialist-to-manager/"
+  },
+  {
+   "id": "k2-noi-ro-muc-tieu-doi",
+   "khoa": "n5",
+   "ky_nang": "K2",
+   "bac": 5,
+   "nhom": [
+    "N5"
+   ],
+   "tieu_de": "Nói rõ mục tiêu để cả đội hiểu và làm",
+   "mo_ta": "Viết mục tiêu đội một trang, gắn với mục tiêu đơn vị, rồi kiểm tra xem đội hiểu đúng chưa.",
+   "muc_tieu": [
+    "Viết Mục tiêu đội một trang: vì sao, 2–3 kết quả đo được, việc không làm, phần của từng người.",
+    "Kiểm tra đội hiểu mục tiêu bằng cách nhờ 2 người nói lại bằng lời của họ."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k2-noi-ro-muc-tieu-doi/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k2-make-team-goals-clear/"
+  },
+  {
+   "id": "k9-giao-viec-va-theo-doi",
+   "khoa": "n5",
+   "ky_nang": "K9",
+   "bac": 5,
+   "nhom": [
+    "N5"
+   ],
+   "tieu_de": "Giao việc rõ, theo dõi và phản hồi định kỳ",
+   "mo_ta": "Giao việc bằng phiếu 6 ô, chọn mức tự quyết, theo dõi theo mốc và phản hồi đúng lúc.",
+   "muc_tieu": [
+    "Giao một việc bằng Phiếu giao việc 6 ô và nhờ người nhận nhắc lại.",
+    "Chọn mức tự quyết phù hợp và đặt mốc kiểm tra cho việc đã giao."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k9-giao-viec-va-theo-doi/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k9-delegate-and-follow-up/"
+  },
+  {
+   "id": "k1-lang-nghe-de-coaching",
+   "khoa": "n5",
+   "ky_nang": "K1",
+   "bac": 5,
+   "nhom": [
+    "N5"
+   ],
+   "tieu_de": "Lắng nghe để coaching trong buổi 1-1",
+   "mo_ta": "Dùng buổi 1-1 cho nhân viên, hỏi theo 4 bước, nghe nhiều hơn nói, và biết khi nào nên chỉ dẫn.",
+   "muc_tieu": [
+    "Dẫn một buổi 1-1 coaching 20 phút theo 4 bước: mục tiêu, thực tế, lựa chọn, bước tiếp.",
+    "Phân biệt lúc nên coaching và lúc nên chỉ dẫn trực tiếp."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k1-lang-nghe-de-coaching/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k1-listen-to-coach/"
+  },
+  {
+   "id": "k8-doi-thoai-kho",
+   "khoa": "n5",
+   "ky_nang": "K8",
+   "bac": 4,
+   "nhom": [
+    "N5"
+   ],
+   "tieu_de": "Xử lý xung đột và đối thoại khó trong đội",
+   "mo_ta": "Chuẩn bị bằng sự kiện, mở lời ngắn, nghe phía bên kia, cùng thỏa thuận và hẹn ngày xem lại.",
+   "muc_tieu": [
+    "Chuẩn bị một cuộc đối thoại khó bằng phiếu 6 bước, bắt đầu từ sự kiện cụ thể.",
+    "Hòa giải xung đột giữa hai thành viên bằng cách gặp riêng rồi gặp chung."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k8-doi-thoai-kho/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k8-hold-difficult-conversations/"
+  },
+  {
+   "id": "k8-xay-doi-hoa-nhap",
+   "khoa": "n5",
+   "ky_nang": "K8",
+   "bac": 5,
+   "nhom": [
+    "N5"
+   ],
+   "tieu_de": "Xây đội có vai trò rõ, ai cũng được đóng góp",
+   "mo_ta": "Viết Thỏa thuận làm việc của đội, chia đều việc không tên, họp sao cho ai cũng nói, và xem lại mỗi quý.",
+   "muc_tieu": [
+    "Cùng đội viết Thỏa thuận làm việc gồm vai trò, cách họp, cách chia việc và quy tắc cho hoàn cảnh khác nhau.",
+    "Dùng 3 câu hỏi để đội tự xem lại cách phối hợp mỗi quý."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k8-xay-doi-hoa-nhap/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k8-build-an-inclusive-team/"
+  },
+  {
+   "id": "k6-dan-dat-thay-doi-va-ai",
+   "khoa": "n5",
+   "ky_nang": "K6",
+   "bac": 5,
+   "nhom": [
+    "N5"
+   ],
+   "tieu_de": "Dẫn đội qua thay đổi, gồm đưa AI vào công việc",
+   "mo_ta": "Nói rõ lý do, thử nhỏ trước, nghe lo ngại, hỗ trợ trong lúc chuyển, và đặt quy tắc dùng AI cho đội.",
+   "muc_tieu": [
+    "Lập Kế hoạch thay đổi 6 bước: lý do, cái đổi và cái giữ, thử nhỏ, lo ngại, hỗ trợ, đo lại.",
+    "Viết Quy tắc dùng AI của đội gồm 5 dòng: công cụ, dữ liệu, kiểm tra, ghi rõ, trách nhiệm."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k6-dan-dat-thay-doi-va-ai/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k6-lead-change-and-ai-adoption/"
+  },
+  {
+   "id": "k5-phan-bo-nguon-luc-va-on-tap",
+   "khoa": "n5",
+   "ky_nang": "K5",
+   "bac": 5,
+   "nhom": [
+    "N5"
+   ],
+   "tieu_de": "Ôn tập: phân bổ người theo ưu tiên của đội",
+   "mo_ta": "Ôn trộn cả khóa, so việc với sức thật của đội, chọn việc không làm và báo cấp trên.",
+   "muc_tieu": [
+    "Lập Bảng phân bổ quý: so công sức cần cho từng việc với sức thật của đội.",
+    "Viết Danh sách không làm gồm việc dừng, việc hoãn, và báo cấp trên kèm lý do."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k5-phan-bo-nguon-luc-va-on-tap/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k5-allocate-resources-and-review/"
+  },
+  {
+   "id": "k9-tu-quan-ly-doi-den-lanh-dao-to-chuc",
+   "khoa": "n6",
+   "ky_nang": "K9",
+   "bac": 5,
+   "nhom": [
+    "N6"
+   ],
+   "tieu_de": "Từ quản lý đội đến lãnh đạo tổ chức",
+   "mo_ta": "Tách việc của cấp dưới khỏi việc chỉ cấp điều hành làm được, rồi giữ lịch cho các việc đó.",
+   "muc_tieu": [
+    "Phân loại việc trong một tuần thành việc cấp dưới làm được và việc cấp tổ chức.",
+    "Lập Lịch điều hành 4 tuần với khung giờ cố định cho việc cấp tổ chức."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k9-tu-quan-ly-doi-den-lanh-dao-to-chuc/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k9-from-team-manager-to-organisation-leader/"
+  },
+  {
+   "id": "k3-quyet-dinh-chien-luoc-theo-nhom",
+   "khoa": "n6",
+   "ky_nang": "K3",
+   "bac": 5,
+   "nhom": [
+    "N6"
+   ],
+   "tieu_de": "Quyết định chiến lược theo nhóm, có góc nhìn bên ngoài và pre-mortem",
+   "mo_ta": "Ước tính từ các dự án tương tự, rồi cho cả nhóm tưởng tượng thất bại trước khi chốt.",
+   "muc_tieu": [
+    "Đặt ước tính chi phí hoặc thời gian cho một quyết định lớn từ ít nhất 5 trường hợp tương tự.",
+    "Chủ trì một buổi pre-mortem 45 phút và ghi Biên bản pre-mortem gồm lý do, biện pháp, người chịu trách nhiệm."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k3-quyet-dinh-chien-luoc-theo-nhom/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k3-make-strategic-decisions-as-a-group/"
+  },
+  {
+   "id": "k5-chien-luoc-thanh-thuc-thi",
+   "khoa": "n6",
+   "ky_nang": "K5",
+   "bac": 5,
+   "nhom": [
+    "N6"
+   ],
+   "tieu_de": "Biến chiến lược thành việc làm của từng khối",
+   "mo_ta": "Tối đa 3 ưu tiên, mỗi khối viết phần đóng góp và chỗ phụ thuộc, họp tháng để quyết theo tiêu chí viết trước.",
+   "muc_tieu": [
+    "Chuyển một ưu tiên chiến lược thành 3–5 kết quả đo được, chia cho từng khối, có ghi chỗ phụ thuộc.",
+    "Thiết lập buổi rà soát hằng tháng có tiêu chí tiếp tục, đổi hoặc dừng viết trước."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k5-chien-luoc-thanh-thuc-thi/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k5-turn-strategy-into-execution/"
+  },
+  {
+   "id": "k2-truyen-dat-qua-nhieu-cap",
+   "khoa": "n6",
+   "ky_nang": "K2",
+   "bac": 5,
+   "nhom": [
+    "N6"
+   ],
+   "tieu_de": "Truyền đạt định hướng qua nhiều cấp quản lý",
+   "mo_ta": "Viết Bản định hướng một trang, báo quản lý cấp trung trước, rồi hỏi thẳng tuyến đầu xem thông điệp còn đúng không.",
+   "muc_tieu": [
+    "Viết Bản định hướng một trang gồm 5 phần, có nói rõ điều chưa biết.",
+    "Lập kế hoạch truyền đạt theo thứ tự cấp, và kiểm tra thông điệp ở tuyến đầu sau 2 tuần."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k2-truyen-dat-qua-nhieu-cap/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k2-communicate-across-levels/"
+  },
+  {
+   "id": "k8-thiet-ke-quyen-quyet-dinh",
+   "khoa": "n6",
+   "ky_nang": "K8",
+   "bac": 5,
+   "nhom": [
+    "N6"
+   ],
+   "tieu_de": "Thiết kế quyền quyết định giữa các khối",
+   "mo_ta": "Với mỗi quyết định hay gặp, ghi ai đề xuất, ai được hỏi, ai quyết, ai được báo. Mỗi quyết định chỉ một người quyết.",
+   "muc_tieu": [
+    "Lập Bảng quyền quyết định cho 5 quyết định hay gặp, mỗi quyết định có đúng một người quyết.",
+    "Chỉ ra 2 điểm nghẽn do cơ cấu gây ra, dựa trên 3 dấu hiệu."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k8-thiet-ke-quyen-quyet-dinh/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k8-design-decision-rights/"
+  },
+  {
+   "id": "k1-nghe-tin-hieu-yeu",
+   "khoa": "n6",
+   "ky_nang": "K1",
+   "bac": 5,
+   "nhom": [
+    "N6"
+   ],
+   "tieu_de": "Nghe tín hiệu yếu và giúp tin xấu đi lên",
+   "mo_ta": "Phản ứng đúng khi nghe tin xấu, lập kênh để tin quan trọng lên đến ban điều hành trong 48 giờ, và tự đi nghe tuyến đầu.",
+   "muc_tieu": [
+    "Phản ứng với một tin xấu theo 3 bước: cảm ơn, hỏi sự kiện, hỏi cần gì.",
+    "Lập Kênh tin xấu: loại tin phải lên ban điều hành trong 48 giờ, qua ai, và ai được báo vượt cấp."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k1-nghe-tin-hieu-yeu/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k1-hear-weak-signals/"
+  },
+  {
+   "id": "k10-rui-ro-tuan-thu-va-quan-tri-ai",
+   "khoa": "n6",
+   "ky_nang": "K10",
+   "bac": 5,
+   "nhom": [
+    "N6"
+   ],
+   "tieu_de": "Sổ rủi ro, trách nhiệm người quản lý và quản trị AI",
+   "mo_ta": "Lập sổ 10 rủi ro lớn có người chủ và ngưỡng cảnh báo, biết nghĩa vụ của người quản lý, và lập danh mục AI tổ chức đang dùng.",
+   "muc_tieu": [
+    "Lập Sổ rủi ro 10 dòng, mỗi rủi ro có người chủ, biện pháp và ngưỡng cảnh báo.",
+    "Lập Danh mục AI của tổ chức: hệ thống nào, dùng dữ liệu gì, ai chịu trách nhiệm, con người kiểm tra ở đâu."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k10-rui-ro-tuan-thu-va-quan-tri-ai/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k10-risk-compliance-and-ai-governance/"
+  },
+  {
+   "id": "k9-lanh-dao-ke-can-va-on-tap",
+   "khoa": "n6",
+   "ky_nang": "K9",
+   "bac": 5,
+   "nhom": [
+    "N6"
+   ],
+   "tieu_de": "Ôn tập: chuẩn bị lãnh đạo kế cận và kế nhiệm",
+   "mo_ta": "Ôn trộn cả khóa, rồi lập Bản đồ kế nhiệm cho các vị trí then chốt và kế hoạch phát triển cho người kế cận.",
+   "muc_tieu": [
+    "Lập Bản đồ kế nhiệm cho các vị trí then chốt, với 3 mức sẵn sàng của người kế cận.",
+    "Viết kế hoạch phát triển cho một người kế cận, gồm việc thử thách, người kèm và mốc xem lại."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k9-lanh-dao-ke-can-va-on-tap/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k9-develop-successors-and-review/"
+  },
+  {
+   "id": "k1-kham-pha-khach-hang",
+   "khoa": "n7",
+   "ky_nang": "K1",
+   "bac": 4,
+   "nhom": [
+    "N7"
+   ],
+   "tieu_de": "Từ ý tưởng đến giả thuyết: khám phá khách hàng",
+   "mo_ta": "Biến ý tưởng thành 3 giả thuyết kiểm được, rồi phỏng vấn 10 khách hàng về việc họ đã làm, không hỏi họ có thích ý tưởng không.",
+   "muc_tieu": [
+    "Viết 3 giả thuyết về khách hàng, vấn đề và mức sẵn lòng trả, mỗi giả thuyết có thể đúng hoặc sai.",
+    "Soạn và thực hiện một cuộc phỏng vấn không dẫn dắt, hỏi về việc khách đã làm trong quá khứ."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k1-kham-pha-khach-hang/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k1-discover-your-customers/"
+  },
+  {
+   "id": "k3-thu-nghiem-va-quyet-dinh-pivot",
+   "khoa": "n7",
+   "ky_nang": "K3",
+   "bac": 4,
+   "nhom": [
+    "N7"
+   ],
+   "tieu_de": "Thử nghiệm có tiêu chí và quyết định pivot",
+   "mo_ta": "Chọn giả thuyết rủi ro nhất, thiết kế thử nghiệm rẻ có chỉ số và ngưỡng định trước, rồi quyết tiếp tục, pivot hay dừng.",
+   "muc_tieu": [
+    "Thiết kế một thử nghiệm rẻ, có chỉ số, ngưỡng quyết định, thời hạn và chi phí tối đa, viết trước khi chạy.",
+    "Dùng kết quả thử nghiệm để chọn một trong ba hướng: tiếp tục, pivot hoặc dừng, và nêu lý do."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k3-thu-nghiem-va-quyet-dinh-pivot/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k3-run-experiments-and-decide-to-pivot/"
+  },
+  {
+   "id": "k6-chu-dong-va-phuc-hoi",
+   "khoa": "n7",
+   "ky_nang": "K6",
+   "bac": 4,
+   "nhom": [
+    "N7"
+   ],
+   "tieu_de": "Chủ động và phục hồi sau thất bại",
+   "mo_ta": "Lập kế hoạch 90 ngày có phương án dự phòng, lường trước trở ngại, và biến một thất bại thành một điều chỉnh cụ thể trong 48 giờ.",
+   "muc_tieu": [
+    "Lập kế hoạch 90 ngày gồm 3 mốc, mỗi mốc có một trở ngại dự đoán và một phương án dự phòng.",
+    "Viết lại một thất bại thành phiếu rút kinh nghiệm, có một hành động cụ thể trong 48 giờ."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k6-chu-dong-va-phuc-hoi/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k6-take-initiative-and-bounce-back/"
+  },
+  {
+   "id": "k5-nhung-con-so-song-con",
+   "khoa": "n7",
+   "ky_nang": "K5",
+   "bac": 3,
+   "nhom": [
+    "N7"
+   ],
+   "tieu_de": "Những con số sống còn: dòng tiền, hòa vốn, biên lợi nhuận",
+   "mo_ta": "Lập dự báo dòng tiền 13 tuần, tính biên lợi nhuận gộp và điểm hòa vốn, và biết còn bao nhiêu tháng trước khi hết tiền.",
+   "muc_tieu": [
+    "Lập bảng dự báo dòng tiền 13 tuần, ghi tiền vào khi tiền về thật, và chỉ ra tuần có nguy cơ âm tiền.",
+    "Tính biên lợi nhuận gộp, điểm hòa vốn theo tháng và số tháng còn trụ được với tiền hiện có."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k5-nhung-con-so-song-con/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k5-the-numbers-that-keep-you-alive/"
+  },
+  {
+   "id": "k10-phap-ly-khoi-su",
+   "khoa": "n7",
+   "ky_nang": "K10",
+   "bac": 3,
+   "nhom": [
+    "N7"
+   ],
+   "tieu_de": "Pháp lý khởi sự: từ hộ kinh doanh lên doanh nghiệp",
+   "mo_ta": "So sánh hộ kinh doanh với các loại hình doanh nghiệp theo bốn câu hỏi, biết các hỗ trợ mới cho doanh nghiệp nhỏ, và lập bảng kiểm trước khi đăng ký.",
+   "muc_tieu": [
+    "So sánh hộ kinh doanh, công ty TNHH và công ty cổ phần theo bốn câu hỏi: trách nhiệm, số chủ, gọi vốn, giấy tờ.",
+    "Lập bảng kiểm pháp lý khởi sự, ghi rõ việc nào cần hỏi chuyên gia và văn bản nào cần đọc."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k10-phap-ly-khoi-su/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k10-legal-basics-for-starting-up/"
+  },
+  {
+   "id": "k9-tuyen-va-giu-nhan-vien-dau-tien",
+   "khoa": "n7",
+   "ky_nang": "K9",
+   "bac": 3,
+   "nhom": [
+    "N7"
+   ],
+   "tieu_de": "Tuyển và giữ những nhân viên đầu tiên",
+   "mo_ta": "Mô tả việc bằng kết quả 90 ngày, thử bằng một bài làm thật, làm đúng hợp đồng và bảo hiểm, rồi giữ người bằng gặp 1-1 hằng tuần.",
+   "muc_tieu": [
+    "Viết mô tả việc cho người đầu tiên bằng 3 kết quả cần đạt trong 90 ngày, và một bài làm thử ngắn.",
+    "Lập bảng kiểm khi nhận người: hợp đồng lao động, thử việc, bảo hiểm xã hội và nội quy."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k9-tuyen-va-giu-nhan-vien-dau-tien/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k9-hire-and-keep-your-first-employees/"
+  },
+  {
+   "id": "k2-pitch-ba-phut",
+   "khoa": "n7",
+   "ky_nang": "K2",
+   "bac": 3,
+   "nhom": [
+    "N7"
+   ],
+   "tieu_de": "Kể chuyện để huy động nguồn lực: pitch 3 phút",
+   "mo_ta": "Soạn pitch 3 phút gồm 5 phần, dựa trên bằng chứng từ thử nghiệm, tách rõ số đã có với số dự báo, và kết thúc bằng một đề nghị cụ thể.",
+   "muc_tieu": [
+    "Soạn pitch 3 phút gồm 5 phần: vấn đề, bằng chứng, giải pháp, con số, đề nghị cụ thể.",
+    "Kiểm pitch của mình bằng cách nhờ người nghe nhắc lại đề nghị, và tách số đã có với số dự báo."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k2-pitch-ba-phut/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k2-pitch-in-three-minutes/"
+  },
+  {
+   "id": "k10-van-hanh-so-du-lieu-va-on-tap",
+   "khoa": "n7",
+   "ky_nang": "K10",
+   "bac": 3,
+   "nhom": [
+    "N7"
+   ],
+   "tieu_de": "Ôn tập: vận hành số tối giản, dữ liệu và AI",
+   "mo_ta": "Ôn trộn cả khóa, rồi lập Bảng công cụ số, viết thông báo xử lý dữ liệu cho khách và đặt 3 quy tắc dùng AI cho doanh nghiệp nhỏ.",
+   "muc_tieu": [
+    "Lập Bảng công cụ số: mỗi công cụ ghi dữ liệu gì, có dữ liệu cá nhân không, ai có quyền, sao lưu ở đâu.",
+    "Viết thông báo xử lý dữ liệu ngắn cho khách và 3 quy tắc dùng AI cho doanh nghiệp nhỏ."
+   ],
+   "phut": 20,
+   "url": "https://kynanglamviec.com/bai-hoc/k10-van-hanh-so-du-lieu-va-on-tap/",
+   "kiem_ngay": "2026-11-14",
+   "url_en": "https://kynanglamviec.com/en/lessons/k10-digital-operations-data-and-review/"
+  }
+ ]
+}

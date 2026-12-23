@@ -643,4 +643,7 @@ if __name__ == "__main__":
     build_self_assessment(); build_misc()
     build_en.run(sys.modules[__name__])
     build_static()
+    if not PREVIEW:
+        import lessons_json
+        lessons_json.run(OUT)
     print(f"Đã sinh {len(PAGES)} trang vào {OUT.relative_to(ROOT)}/")
